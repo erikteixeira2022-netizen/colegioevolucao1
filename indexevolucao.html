@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evolução · Curso de Primeiros Socorros</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="w">
+<div class="brand"><span>Evolução · Escola Online</span><span>Curso certificado</span></div>
+<div class="hero"><div>
+<h1>Primeiros Socorros para Iniciantes</h1>
+<p>Aprenda a agir com segurança nos primeiros minutos de uma emergência. 40 horas, 8 módulos, certificado com seu nome e CPF.</p>
+<span class="pill">40 horas</span><span class="pill">8 módulos</span><span class="pill">Certificado</span><span class="pill">Promoção de Dezembro</span><br><br>
+<a class="btn" href="#comprar">Quero me matricular · R$ 39,90</a></div>
+<svg viewBox="0 0 320 320" role="img" aria-label="Cruz de primeiros socorros com batimento cardíaco"><circle cx="160" cy="160" r="150" fill="#b3262d" opacity=".08"/><path d="M160 24l112 42v82c0 74-50 126-112 150C98 274 48 222 48 148V66z" fill="#b3262d"/><path d="M142 92h36v50h50v36h-50v50h-36v-50H92v-36h50z" fill="#fff"/><path d="M60 250h60l16-30 24 56 18-40 14 14h68" fill="none" stroke="#b08d4a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div></div>
+
+<section><div class="w"><h2>Conteúdo do curso</h2>
+<p class="note">Os módulos são liberados após a confirmação do pagamento.</p><div id="mods"></div></div></section>
+
+<section id="comprar"><div class="w g">
+<div class="card"><div class="note"><s>De R$ 69,90</s> por apenas</div><div class="price">R$ 39,90</div><p><b>Promoção de Dezembro:</b> valor promocional enquanto ainda houver vagas disponíveis.</p><p>Pagamento único via Pix. Preencha seus dados para gerar o código.</p>
+<input id="n" placeholder="Nome completo"><input id="e" type="email" placeholder="E-mail"><input id="c" placeholder="CPF" inputmode="numeric" maxlength="14">
+<button class="btn" onclick="pay()">Gerar Pix</button></div>
+<div class="card hide" id="px"><h3>Seu Pix</h3><div id="qr"></div><p class="note">Pix copia e cola:</p><div class="code" id="pc"></div><br>
+<button class="btn o" onclick="navigator.clipboard&&navigator.clipboard.writeText(pc.textContent)">Copiar código</button>
+<a class="btn o" id="ml" href="#">Enviar para meu e-mail</a>
+<p class="note">Após pagar, envie o comprovante para evolucaocolegio694@gmail.com e aguarde o código de acesso para a liberação do curso.</p></div></div>
+<div class="w card" style="margin-top:14px"><h3>Já recebi meu código de acesso</h3><input id="k" placeholder="Código de acesso"><button class="btn" onclick="unlock()">Liberar curso</button> <span id="er" class="note"></span></div></section>
+
+<section id="curso" class="hide"><div class="w"><h2>Seu curso</h2><div id="les"></div>
+<div class="card"><h3>Concluí o curso</h3><p class="note">Confirme os dados do certificado.</p><button class="btn" onclick="cert()">Emitir certificado</button></div>
+<div id="cert" class="hide"></div><br><button class="btn o hide" id="pr" onclick="print()">Imprimir / salvar em PDF</button></div></section>
+<div class="w note" style="padding-bottom:40px">© Evolução · Este curso não substitui atendimento médico. Em emergência, ligue 192 (SAMU) ou 193 (Bombeiros).</div>
+
+<script src="script.js"></script></body></html>
